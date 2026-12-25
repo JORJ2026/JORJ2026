@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="../hub/pad.js"></script><script src="../hub/back.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>TurfWarRally</title>
+<meta name="claude:search" content="A 3D rally racing game in the browser. Drive golf carts, mowers, classic cars, bikes, hoverboards and tanks, 255 vehicles in all, against the clock on 170 generated rally maps in 20 countries and an off-road category. A co-driver calls the corners. Menus look like a golf scorecard in green, pale card stock and yellow. Works with a controller, keyboard or touch. Other names: World Rough Championship, rally game, rally parody, lawn mower racing, golf cart racing.">
+<meta name="theme-color" content="#17592f">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="ui.css?v=2.1">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="boot" class="show"><div><div class="logo-twr">Turf<i>War</i>Rally</div><div class="b-text">Getting the carts out of the shed</div></div></div>
+<div id="loading"><div><div class="l-road"></div><div class="l-head"></div><div class="l-text"></div></div></div>
+
+<div id="menu" class="screen"></div>
+<div id="screen" class="screen"></div>
+
+<div id="hud"></div>
+<div id="touch">
+  <div id="tc-steer"><div id="tc-knob"></div><span>Slide to steer</span></div>
+  <div class="tc-lr"><button id="tc-left" aria-label="Steer left">←</button><button id="tc-right" aria-label="Steer right">→</button></div>
+  <div class="tc-pedals"><button id="tc-hb">Hand</button><button id="tc-brake">Brake</button><button id="tc-gas">Gas</button></div>
+  <div class="tc-top"><button id="tc-horn">Horn</button><button id="tc-cam">View</button><button id="tc-reset">Reset</button><button id="tc-pause">Pause</button></div>
+</div>
+<div id="replay"><span id="rp-time"></span><button id="rp-play">Pause</button><button id="rp-speed">Speed 1×</button><button id="rp-cam">View: TV</button><button id="rp-exit">Leave replay</button></div>
+<div class="rp-tag">Replay</div>
+<div id="toast" role="status"></div>
+<script src="three.min.js"></script>
+<script src="routes.js?v=2.2"></script>
+<script src="../rally-kit/rich.js?v=3"></script>
+<script src="../rally-kit/classics.js?v=2"></script>
+<script src="../rally-kit/military.js?v=2"></script>
+<script src="../rally-kit/kit.js?v=3"></script>
+<script src="game.js?v=2.2"></script>
+<div id="updated" style="position:fixed;right:5px;bottom:3px;z-index:2147483000;font:500 8pt/1 system-ui,sans-serif;color:rgba(255,255,255,.72);text-shadow:0 0 2px #000,0 1px 1px #000;pointer-events:none;white-space:nowrap">Last updated Dec 18, 2026, 7:39 PM ET</div>
+</body>
+</html>

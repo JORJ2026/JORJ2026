@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jack’s Projects: music apps, games, simulators and tools</title>
+<meta name="description" content="A library of free browser apps by Jack Orville Rose Jr.: guitar and music apps, games, 3D simulators, creative studios and everyday tools. Works with mouse, keyboard, touch and game controllers.">
+<meta name="author" content="Jack Orville Rose Jr.">
+<meta name="theme-color" content="#111a24">
+<meta property="og:title" content="Jack’s Projects">
+<meta property="og:description" content="Guitar and music apps, games, 3D simulators and creative tools. Free, in your browser.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="hub/hub.css">
+<script src="hub/pad.js"></script>
+<script src="../shared/back.js" defer></script>
+</head>
+<body>
+<header>
+  <h1><a href="#home">Jack’s Projects</a></h1>
+</header>
+<div class="lib">
+  <aside>
+    <a class="home" href="#home">Home</a>
+    <input id="q" type="search" placeholder="Search by name or kind" aria-label="Search the library" autocomplete="off">
+    <nav id="side" aria-label="Library"></nav>
+  </aside>
+  <main id="main" tabindex="-1">
+    <div id="view"></div>
+    <section id="compare" hidden aria-labelledby="cmp">
+      <h2 id="cmp">Which video studio?</h2>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="cmp">
+      <table>
+      <thead><tr><td></td><th scope="col">Play-Along 2</th><th scope="col">ChalkTab</th><th scope="col">Chalk Band</th><th scope="col">Backing Track</th><th scope="col">Chord Chart</th><th scope="col">Play-Along</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Choose it for</th><td>Writing your own songs</td><td>Reading tab as it plays</td><td>Showing the whole band</td><td>Learning what to solo with</td><td>Following the changes</td><td>Learning a melody or tab</td></tr>
+        <tr><th scope="row">Built-in songs and lessons</th><td>4,650</td><td>5,500</td><td>4,596</td><td>3,500</td><td>4,740</td><td>4,500</td></tr>
+        <tr><th scope="row">Christmas tracks</th><td>110</td><td>500</td><td>96</td><td>None</td><td>240</td><td>None</td></tr>
+        <tr><th scope="row">Drum loops</th><td>1,000</td><td>1,000</td><td>None</td><td>None</td><td>None</td><td>None</td></tr>
+        <tr><th scope="row">Build your own progression</th><td>Yes</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Opens Guitar Pro 6 (.gpx)</th><td>Yes</td><td>Yes</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+      </tbody>
+    </table>
+      </div>
+      <p>All six open MIDI and Guitar Pro files, take an MP3 or WAV as the soundtrack, and export MP4. Exporting works best in Chrome or Edge on a computer.</p>
+    </section>
+    <noscript><p>The library needs JavaScript. You can also browse the <a href="https://github.com/JORJ2026/JORJ2026/tree/main/start">files on GitHub</a>.</p></noscript>
+    <footer>
+      <p>The files you open stay on your device. Settings and saved games are kept in this browser.</p>
+      <p>Produced by Jack Orville Rose Jr. <a href="https://github.com/JORJ2026/JORJ2026/tree/main/start">Source on GitHub</a></p>
+    </footer>
+  </main>
+</div>
+<div id="legend" aria-hidden="true"><span><b>A</b> Select</span><span><b>B</b> Back</span><span><b>Y</b> Search</span><span><b>LB</b><b>RB</b> Category</span><span><b>Menu</b> Full screen</span></div>
+<p id="dlmsg" role="status"></p>
+<script src="hub/apps.js"></script>
+<script src="hub/packages.js"></script>
+<script src="hub/hub.js"></script>
+</body>
+</html>
