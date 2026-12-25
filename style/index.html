@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Film Styles</title>
+<meta name="description" content="99 film styles with posters and 2,000 more written guides. Open one, read it, and copy it into a prompt.">
+<link rel="icon" href="../hub/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="browse">
+<header>
+<p class="up"><a href="../">All projects</a></p>
+<h1>Film Styles</h1>
+<p class="lead">Written guides that tell a coding agent how a film should look, move and sound. Open one and copy it into your prompt. 99 have a poster from a finished demo film; 2,000 are guides only.</p>
+<div class="find"><label>Search <input id="q" type="search" autocomplete="off" placeholder="woodcut, neon, documentary"></label>
+<label>Category <select id="cat"><option value="">All 25</option></select></label>
+<p id="count" role="status"></p></div>
+</header>
+<main><ul id="pics"></ul><div id="more"></div></main>
+<footer><p>A modified copy of <a href="https://github.com/lemomo-ai/lemo-opuscar">Lemo-Opuscar by Lemomo (LemoLab)</a>, guides under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. See <a href="NOTICE.md">the notice</a> and <a href="LICENSE">the licence</a>. The complete library, with the demo code and tools, is the <a href="https://github.com/JORJ2026/JORJ2026/tree/style-library">style-library branch</a>.</p></footer>
+</div>
+<article id="read" hidden aria-live="polite"></article>
+<noscript>This page needs JavaScript. The guides are also plain files in the styles folder.</noscript>
+<script src="catalog.js"></script>
+<script src="style.js"></script>
+</body>
+</html>
