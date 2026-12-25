@@ -1,9 +1,10 @@
-# Publishes the site to https://jorj2026.github.io/JORJ2026/ every time main changes.
+# Publishes the site to https://jorj2026.github.io/JORJ2026/ every time all-projects changes.
+# To publish from main instead: allow main in Settings > Environments > github-pages > Deployment branches, then change the branch below.
 # To publish by hand: Actions > Publish the site > Run workflow. (Settings > Pages > Source has to say "GitHub Actions".)
 name: Publish the site
 on:
   push:
-    branches: [main]
+    branches: [all-projects]
   workflow_dispatch:
 permissions:
   contents: read

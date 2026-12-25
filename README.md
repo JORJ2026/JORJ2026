@@ -22,7 +22,7 @@ Each project is a folder on `main`, and each folder is a page.
 
 - `index.html` and `hub/`: the hub page.
 - `shared/`: the loader for large files (`remote.js`), the link back to the hub (`back.js`) and a word list that several apps use.
-- `.github/workflows/pages.yml`: publishes the site every time `main` changes.
+- `.github/workflows/pages.yml`: publishes the site every time `all-projects` changes.
 - `g1` and `t2` hold the built game. Their source is in `g1/source` and `t2/source`: run `npm ci && npm run build` there, then copy `dist/` over the page.
 
 ## Branches that have to stay
