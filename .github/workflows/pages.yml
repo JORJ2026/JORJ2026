@@ -1,0 +1,37 @@
+# Publishes the site to https://jorj2026.github.io/JORJ2026/ every time main changes.
+# To publish by hand: Actions > Publish the site > Run workflow. (Settings > Pages > Source has to say "GitHub Actions".)
+name: Publish the site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      # GitHub Pages allows 1 GB for a site: stop here with a clear message rather than halfway through publishing
+      - name: Check the size
+        run: |
+          mb=$(du -sm --exclude=.git --apparent-size . | cut -f1)
+          echo "The site is $mb MB"
+          if [ "$mb" -gt 1024 ]; then echo "::error::The site is $mb MB, over GitHub Pages' 1 GB limit. Move large files to the app-data branch."; exit 1; fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v5
