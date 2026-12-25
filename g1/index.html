@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Produced by Jack Orville Rose Jr -->
+<meta name="author" content="Jack Orville Rose Jr">
+<meta name="producer" content="Produced by Jack Orville Rose Jr">
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Grumble" />
+<meta name="theme-color" content="#000000" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="icon-180.png" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 10 10%27%3E%3Ctext y=%278.5%27 font-size=%279%27%3E🎄%3C/text%3E%3C/svg%3E" />
+<title>The Grumble of Jollywobble Hollow</title>
+<style>html,body{height:100%;color:#fff;background:#0b1030;height:100dvh;margin:0;font-family:Georgia,Times New Roman,serif;overflow:hidden}canvas#game{width:100%;height:100%;display:block}#hud{pointer-events:none;position:fixed;inset:0}.pill{background:#0a0e28a6;border:2px solid #ffd35a;padding:6px 14px;font-size:16px;position:absolute}#stats{top:12px;left:12px}#region{top:12px;right:12px}#quest{max-width:46vw;bottom:12px;left:12px}#meter{bottom:12px;right:12px}#toast{opacity:0;background:#c8102e;border:2px solid #fff;padding:10px 20px;font-size:18px;transition:opacity .3s;position:fixed;top:96px;left:50%;transform:translate(-50%)}#dialog{pointer-events:auto;background:#0a0e28e6;border:3px solid #ffd35a;width:min(780px,92vw);padding:16px 22px;font-size:20px;line-height:1.4;display:none;position:fixed;bottom:70px;left:50%;transform:translate(-50%)}#dialog b{color:#8fe36b}#dialog small{opacity:.7;margin-top:8px;font-size:13px;display:block}#title{text-align:center;z-index:5;background:radial-gradient(circle at 50% 30%,#2b3a8f,#0b1030 70%);flex-direction:column;justify-content:center;align-items:center;gap:14px;display:flex;position:fixed;inset:0}#title h1{color:#8fe36b;text-shadow:3px 3px #c8102e;margin:0;font-size:min(8vw,64px);transform:rotate(-2deg)}#title p{opacity:.9;max-width:560px}button{font:inherit;color:#fff;cursor:pointer;background:#c8102e;border:3px solid #fff;padding:10px 26px;font-size:22px}button:hover{background:#e0213f}#mg{z-index:4;background:#05081ee0;flex-direction:column;justify-content:center;align-items:center;display:none;position:fixed;inset:0}#mg canvas{background:#16224f;border:4px solid #ffd35a;max-width:96vw;max-height:70vh}#mgtext{margin:10px;font-size:20px}#help{opacity:.7;font-size:13px;position:fixed;bottom:56px;left:50%;transform:translate(-50%)}</style>
+  <script type="module" crossorigin src="./assets/index-AkoBF-EG.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUQnUscu.css">
+<script src="../shared/back.js" defer></script>
+</head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="cb-protan"><feColorMatrix values="0.567 0.433 0 0 0  0.558 0.442 0 0 0  0 0.242 0.758 0 0  0 0 0 1 0"/></filter><filter id="cb-deutan"><feColorMatrix values="0.625 0.375 0 0 0  0.7 0.3 0 0 0  0 0.3 0.7 0 0  0 0 0 1 0"/></filter><filter id="cb-tritan"><feColorMatrix values="0.95 0.05 0 0 0  0 0.433 0.567 0 0  0 0.475 0.525 0 0  0 0 0 1 0"/></filter></svg>
+<canvas id="game"></canvas>
+<div id="hud">
+  <div class="pill" id="stats"></div><div class="pill" id="region"></div>
+  <div class="pill" id="quest"></div><div class="pill" id="meter"></div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="loading" style="display:none;position:fixed;inset:0;background:#000;z-index:9;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#fff"><div style="font-size:20px">Loading Jollywobble Hollow…</div><div style="width:min(320px,70vw);height:6px;background:rgba(120,120,128,.4)"><div id="loadbar" style="height:100%;width:0;background:#30d158"></div></div></div>
+<div id="help">WASD move · Shift run · Space jump/glide · E interact · M map · P photo · Esc pause</div>
+<div id="dialog" role="dialog" aria-live="polite" aria-label="Dialogue"></div>
+<div id="mg"><div id="mgtext"></div><canvas id="mgc" width="720" height="440"></canvas></div>
+<div id="title">
+  <h1>The Grumble of<br/>Jollywobble Hollow</h1>
+  <p>Grumble Grizzlethorpe hates noise, glitter, and above all Glimmermas. But a crooked little village, a three hound named Jax, and one very long night may change a grumpy green heart.</p>
+  <button id="start">Begin the Grumbling</button>
+  <button id="cont" style="display:none;background:#2b7a3b">Continue</button>
+  <label style="opacity:.9">Graphics&nbsp;<select id="gfx"></select></label>
+</div>
+<div id="jorj-credit" style="position:fixed;left:50%;bottom:8px;transform:translateX(-50%);z-index:2147483000;font:12px/1.2 system-ui,sans-serif;color:#fff;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:10px;pointer-events:none;transition:opacity 1.5s;opacity:.9">Produced by Jack Orville Rose Jr</div>
+<script>setTimeout(function(){var e=document.getElementById("jorj-credit");if(e)e.style.opacity=0},7000);setTimeout(function(){var e=document.getElementById("jorj-credit");if(e)e.remove()},9000);</script>
+</body>
+</html>

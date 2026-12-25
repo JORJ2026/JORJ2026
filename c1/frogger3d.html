@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Produced by Jack Orville Rose Jr -->
+<meta name="author" content="Jack Orville Rose Jr">
+<meta name="producer" content="Produced by Jack Orville Rose Jr">
+
+<meta charset="utf-8">
+<meta name="theme-color" content="#120d30">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Cross Road 3D</title>
+<link rel="stylesheet" href="frogger3d.css">
+<link rel="stylesheet" href="frogger3d-fx.css">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="modulepreload" href="./vendor/three.module.min.js">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="polish3d.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"><div><b id="sc">0</b><small id="best"></small></div><span id="lv"></span><span id="lives"></span></div>
+<div id="msg" class="hide"></div>
+<a id="back" href="index.html">‹ Store</a>
+<script src="midi.js"></script>
+<script src="polish3d.js"></script>
+<script src="owmap.js"></script>
+<script type="module" src="frogger3d.js"></script>
+<script type="module" src="frogger3d-fx.js"></script>
+<div id="lastUpdateStamp" style="position:fixed;right:6px;bottom:4px;font-size:8pt;line-height:1.2;color:#777;background:transparent;border-radius:0;z-index:2147483647;pointer-events:none;user-select:none;margin:0;padding:0">Last updated: 2026-12-04 20:38 EST</div>
+<div id="jorj-credit" style="position:fixed;left:50%;bottom:8px;transform:translateX(-50%);z-index:2147483000;font:12px/1.2 system-ui,sans-serif;color:#fff;background:rgba(0,0,0,.45);padding:4px 10px;border-radius:10px;pointer-events:none;transition:opacity 1.5s;opacity:.9">Produced by Jack Orville Rose Jr</div>
+<script>setTimeout(function(){var e=document.getElementById("jorj-credit");if(e)e.style.opacity=0},7000);setTimeout(function(){var e=document.getElementById("jorj-credit");if(e)e.remove()},9000);</script>
+</body>
+</html>
